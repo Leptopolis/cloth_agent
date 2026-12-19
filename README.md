@@ -28,8 +28,9 @@ wear_con/
 ├── main.py             # Основной код агента
 ├── requirements.txt    # Python-зависимости
 └── README.md           # Документация
+```
 
-## 
+## Запуск
 
 ```bash
 docker build -t clothes-agent
